@@ -2,7 +2,6 @@
 import Image from "next/image"
 import { Lock, Star, ChevronRight, Zap } from "lucide-react"
 import { Button } from "@/components/ui/button"
-import { SecretComposer } from "@/components/SecretComposer"
 import { PlaceHolderImages } from "@/lib/placeholder-images"
 import { Toaster } from "@/components/ui/toaster"
 
@@ -58,10 +57,13 @@ export default function Home() {
         {/* Primary CTA */}
         <div className="w-full space-y-4">
           <Button 
+            asChild
             className="w-full h-14 text-lg font-bold bg-accent hover:bg-accent/90 text-accent-foreground rounded-2xl shadow-xl transition-all hover:scale-[1.02] flex items-center justify-center gap-2"
           >
-            ACESSAR CONTEÚDO VIP
-            <ChevronRight className="w-5 h-5" />
+            <a href="https://t.me/yumioliveiraa_bot" target="_blank" rel="noopener noreferrer">
+              ACESSAR CONTEÚDO VIP
+              <ChevronRight className="w-5 h-5" />
+            </a>
           </Button>
           
           <div className="flex items-center justify-center gap-6 py-4 text-muted-foreground">
@@ -75,11 +77,6 @@ export default function Home() {
               <span className="text-[10px] uppercase tracking-widest font-bold">Instantâneo</span>
             </div>
           </div>
-        </div>
-
-        {/* GenAI Feature Segment */}
-        <div className="w-full pt-8">
-          <SecretComposer />
         </div>
       </div>
 

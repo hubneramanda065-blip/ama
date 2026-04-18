@@ -1,3 +1,16 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "pool-background",
+      "description": "Blurred swimming pool background",
+      "imageUrl": "https://i.postimg.cc/hjh2TQyQ/piscina2.jpg",
+      "imageHint": "swimming pool"
+    },
+    {
+      "id": "hero-party",
+      "description": "Circular party hero image",
+      "imageUrl": "https://i.postimg.cc/BZrmP6xJ/festa3.jpg",
+      "imageHint": "party celebration"
+    }
+  ]
 }
